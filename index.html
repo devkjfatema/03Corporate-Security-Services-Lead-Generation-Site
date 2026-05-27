@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Outpost Security Services – Elite private security solutions across Southern California." />
+  <title>Outpost Security Services | Elite Private Security – Southern California</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',sans-serif;background:#0A0A0B;color:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    ul,ol{list-style:none}
+    img{display:block;max-width:100%}
+    button{cursor:pointer;background:none;border:none;font:inherit}
+    ::-webkit-scrollbar{width:6px}
+    ::-webkit-scrollbar-track{background:#0A0A0B}
+    ::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+    ::-webkit-scrollbar-thumb:hover{background:#D4AF37}
+    :root{
+      --gold:#D4AF37;--gold-dark:#b8961e;--gold-dim:rgba(212,175,55,0.1);
+      --bg:#0A0A0B;--card:#111318;--border:#1f2530;
+      --fg:#ffffff;--fg-muted:#8a94a6;--fg-dim:#5a6478;
+    }
+    .container{max-width:1280px;margin:0 auto;padding:0 24px}
+    @media(min-width:640px){.container{padding:0 32px}}
+    @media(min-width:1024px){.container{padding:0 40px}}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:32px}
+    .grid-3{display:grid;grid-template-columns:1fr;gap:24px}
+    .grid-4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    @media(min-width:768px){.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:1024px){.grid-2{grid-template-columns:repeat(2,1fr);gap:64px}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}}
+    .section{padding:96px 0}
+    .section-sm{padding:64px 0}
+    @media(min-width:768px){.section{padding:128px 0}}
+    .section-dark{background:var(--card)}
+    .section-bordered{border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .btn{display:inline-flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.15em;padding:14px 28px;transition:all .25s;cursor:pointer;border:none;white-space:nowrap}
+    .btn svg{width:16px;height:16px;flex-shrink:0}
+    .btn-primary{background:var(--gold);color:#0A0A0B}
+    .btn-primary:hover{background:var(--gold-dark);transform:translateY(-1px)}
+    .btn-outline{border:1px solid rgba(255,255,255,.2);color:var(--fg);background:transparent}
+    .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .btn-outline-gold{border:1px solid var(--gold);color:var(--gold);background:transparent}
+    .btn-outline-gold:hover{background:var(--gold-dim)}
+    .gold-line{width:64px;height:1px;background:var(--gold);margin-top:20px}
+    .gold-line-center{margin-left:auto;margin-right:auto}
+    .eyebrow{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.3em;color:var(--gold);margin-bottom:12px}
+    .page-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,8vw,96px);letter-spacing:.06em;line-height:1;color:var(--fg)}
+    .section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,60px);letter-spacing:.06em;line-height:1.05;color:var(--fg);margin-top:8px}
+    .section-heading-center{text-align:center;max-width:720px;margin:0 auto}
+    .section-heading-center .gold-line{margin:20px auto 0}
+    .section-desc{margin-top:16px;color:var(--fg-muted);font-size:16px;line-height:1.7}
+    .card{background:var(--card);border:1px solid var(--border);padding:32px;transition:border-color .3s}
+    .card:hover{border-color:rgba(212,175,55,.4)}
+    .card-icon{width:32px;height:32px;color:var(--gold);margin-bottom:20px;flex-shrink:0}
+    .card-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg)}
+    .card-desc{margin-top:12px;color:var(--fg-muted);font-size:14px;line-height:1.7}
+    .card-hover-arrow{margin-top:20px;display:flex;align-items:center;gap:8px;color:var(--gold);font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.12em;opacity:0;transition:opacity .25s}
+    .card:hover .card-hover-arrow{opacity:1}
+    .card-hover-arrow svg{width:12px;height:12px}
+    .icon-box{width:48px;height:48px;background:var(--gold-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .icon-box svg{width:24px;height:24px;color:var(--gold)}
+    .icon-box-sm{width:40px;height:40px;background:var(--gold-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .icon-box-sm svg{width:18px;height:18px;color:var(--gold)}
+    .stat-card{text-align:center;padding:24px 16px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.02)}
+    .stat-value{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,52px);color:var(--gold);letter-spacing:.06em}
+    .stat-label{margin-top:8px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--fg-muted)}
+    .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    @media(min-width:1024px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
+    .page{display:none}
+    .page.active{display:block}
+    /* NAVBAR */
+    #navbar{position:fixed;top:0;left:0;right:0;z-index:100;height:80px;display:flex;align-items:center;transition:background .4s,border-bottom .4s,backdrop-filter .4s}
+    #navbar.scrolled{background:rgba(10,10,11,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+    .nav-inner{width:100%;max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .nav-logo img{height:56px;width:auto}
+    .nav-links{display:none;align-items:center;gap:4px}
+    @media(min-width:1200px){.nav-links{display:flex}}
+    .nav-link{padding:8px 12px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--fg-muted);transition:color .2s}
+    .nav-link:hover,.nav-link.active{color:var(--gold)}
+    .nav-right{display:flex;align-items:center;gap:12px}
+    .nav-phone{display:none;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;color:var(--gold)}
+    @media(min-width:640px){.nav-phone{display:flex}}
+    .nav-phone svg{width:14px;height:14px}
+    .nav-cta{display:none}
+    @media(min-width:768px){.nav-cta{display:inline-flex}}
+    .hamburger{display:flex;flex-direction:column;gap:5px;width:28px;cursor:pointer;padding:4px}
+    @media(min-width:1200px){.hamburger{display:none}}
+    .hamburger span{display:block;height:2px;background:var(--fg);transition:all .3s}
+    .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .hamburger.open span:nth-child(2){opacity:0}
+    .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    #mobile-menu{display:none;position:fixed;inset:0;z-index:99;background:rgba(10,10,11,.98);backdrop-filter:blur(20px);padding-top:96px;padding-left:24px;padding-right:24px;overflow-y:auto;flex-direction:column}
+    #mobile-menu.open{display:flex}
+    .mobile-link{display:block;padding:16px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg-muted);border-bottom:1px solid var(--border);transition:color .2s}
+    .mobile-link.active,.mobile-link:hover{color:var(--gold)}
+    .mobile-cta{margin-top:32px;display:flex;flex-direction:column;gap:12px}
+    .mobile-phone{display:flex;align-items:center;justify-content:center;gap:8px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:18px;color:var(--gold);padding:16px}
+    /* HERO */
+    #home-hero{position:relative;height:100vh;min-height:700px;display:flex;align-items:flex-end;overflow:hidden}
+    #home-hero .hero-bg{position:absolute;inset:0}
+    #home-hero .hero-bg img{width:100%;height:100%;object-fit:cover}
+    #home-hero .hero-gradient{position:absolute;inset:0;background:linear-gradient(to top,#0A0A0B 0%,rgba(10,10,11,.7) 50%,rgba(10,10,11,.3) 100%)}
+    #home-hero .hero-gradient-side{position:absolute;inset:0;background:linear-gradient(to right,rgba(10,10,11,.8) 0%,transparent 60%)}
+    .hero-gold-line{position:absolute;bottom:128px;left:0;right:0;height:1px;background:linear-gradient(to right,var(--gold),rgba(212,175,55,.3),transparent)}
+    .hero-content-wrap{position:relative;z-index:2;width:100%;padding-bottom:96px}
+    @media(min-width:768px){.hero-content-wrap{padding-bottom:128px}}
+    .hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(56px,10vw,112px);letter-spacing:.05em;line-height:.95;color:var(--fg)}
+    .hero-title .gold{color:var(--gold)}
+    .hero-sub{margin-top:24px;color:var(--fg-muted);font-size:clamp(15px,2vw,20px);max-width:520px;line-height:1.65}
+    .hero-btns{margin-top:40px;display:flex;flex-direction:column;gap:12px}
+    @media(min-width:480px){.hero-btns{flex-direction:row}}
+    .hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;animation:bounce 2s infinite}
+    .hero-scroll svg{width:20px;height:20px;color:var(--fg-muted)}
+    @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+    .page-hero{position:relative;padding-top:128px;padding-bottom:80px;overflow:hidden}
+    @media(min-width:768px){.page-hero{padding-top:160px;padding-bottom:112px}}
+    .page-hero .hero-bg{position:absolute;inset:0;z-index:0}
+    .page-hero .hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.15}
+    .page-hero .hero-bg-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,11,.6) 0%,#0A0A0B 100%)}
+    .page-hero .hero-content{position:relative;z-index:1}
+    .about-image-wrap{position:relative;overflow:visible}
+    .about-corner{position:absolute;bottom:-16px;right:-16px;width:96px;height:96px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);pointer-events:none}
+    .about-image-border{position:absolute;inset:0;border:1px solid rgba(212,175,55,.2);pointer-events:none}
+    .area-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:48px}
+    .area-tag{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg-muted);transition:all .25s;cursor:pointer}
+    .area-tag:hover{border-color:var(--gold);color:var(--gold)}
+    .area-tag svg{width:14px;height:14px}
+    .text-link{display:inline-flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);transition:gap .2s}
+    .text-link:hover{gap:12px}
+    .text-link svg{width:14px;height:14px}
+    .why-item{display:flex;gap:20px}
+    .why-item .icon-box{width:56px;height:56px}
+    .why-item .icon-box svg{width:28px;height:28px}
+    .why-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg)}
+    .why-desc{margin-top:8px;color:var(--fg-muted);font-size:13px;line-height:1.65}
+    .cta-banner{position:relative;padding:80px 0;overflow:hidden}
+    .cta-banner-gradient{position:absolute;inset:0;background:linear-gradient(to right,rgba(212,175,55,.15),rgba(212,175,55,.08),transparent)}
+    .cta-banner-line-top{position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent)}
+    .cta-banner-line-bot{position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent)}
+    .cta-banner-inner{position:relative;z-index:1;text-align:center}
+    .cta-banner-btns{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:16px}
+    @media(min-width:480px){.cta-banner-btns{flex-direction:row;justify-content:center}}
+    #toast{position:fixed;bottom:32px;right:32px;background:var(--gold);color:#0A0A0B;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;padding:14px 24px;z-index:9999;opacity:0;transform:translateY(16px);transition:all .4s;max-width:340px;pointer-events:none}
+    #toast.show{opacity:1;transform:translateY(0)}
+    /* FOOTER */
+    footer{background:var(--card);border-top:1px solid var(--border)}
+    .footer-cta{border-bottom:1px solid var(--border);padding:40px 0}
+    .footer-cta-inner{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+    @media(min-width:768px){.footer-cta-inner{flex-direction:row;align-items:center;justify-content:space-between}}
+    .footer-cta-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,4vw,44px);letter-spacing:.06em;color:var(--fg)}
+    .footer-cta-sub{color:var(--fg-muted);font-size:14px;margin-top:4px}
+    .footer-cta-btns{display:flex;flex-wrap:wrap;gap:12px}
+    .footer-main{padding:64px 0}
+    .footer-grid{display:grid;grid-template-columns:1fr;gap:48px}
+    @media(min-width:768px){.footer-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:1024px){.footer-grid{grid-template-columns:repeat(4,1fr)}}
+    .footer-logo img{height:64px;width:auto;margin-bottom:16px}
+    .footer-desc{color:var(--fg-muted);font-size:13px;line-height:1.7}
+    .footer-ops{display:flex;align-items:center;gap:8px;margin-top:16px;color:var(--gold);font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px}
+    .footer-ops svg{width:14px;height:14px}
+    .footer-col-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--fg);margin-bottom:20px}
+    .footer-col ul{display:flex;flex-direction:column;gap:8px}
+    .footer-col ul li a{color:var(--fg-muted);font-size:13px;transition:color .2s}
+    .footer-col ul li a:hover{color:var(--gold)}
+    .footer-contact-item{display:flex;align-items:flex-start;gap:12px;font-size:13px;color:var(--fg-muted)}
+    .footer-contact-item svg{width:14px;height:14px;color:var(--gold);margin-top:2px;flex-shrink:0}
+    .footer-contact-item a:hover{color:var(--gold)}
+    .footer-bottom{border-top:1px solid var(--border);padding:20px 0;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;font-size:12px;color:var(--fg-dim)}
+    @media(min-width:640px){.footer-bottom{flex-direction:row;justify-content:space-between;text-align:left}}
+    /* FORMS */
+    .form-label{display:block;font-family:'Montserrat',sans-serif;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--fg-muted);margin-bottom:8px}
+    .form-input,.form-textarea,.form-select{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--fg);font-family:'Inter',sans-serif;font-size:14px;padding:12px 16px;outline:none;transition:border-color .2s}
+    .form-input::placeholder,.form-textarea::placeholder{color:var(--fg-dim)}
+    .form-input:focus,.form-textarea:focus,.form-select:focus{border-color:var(--gold)}
+    .form-textarea{resize:vertical;min-height:120px}
+    .form-select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238a94a6' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+    .form-select option{background:var(--card)}
+    .form-group{display:flex;flex-direction:column;gap:8px}
+    .form-grid{display:grid;grid-template-columns:1fr;gap:20px;margin-bottom:20px}
+    @media(min-width:640px){.form-grid{grid-template-columns:repeat(2,1fr)}}
+    .contact-form{padding:32px;border:1px solid var(--border);background:var(--card)}
+    @media(min-width:640px){.contact-form{padding:48px}}
+    .contact-heading{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4vw,48px);letter-spacing:.06em;color:var(--fg)}
+    .contact-grid{display:grid;grid-template-columns:1fr;gap:48px}
+    @media(min-width:1024px){.contact-grid{grid-template-columns:2fr 3fr}}
+    .contact-info{display:flex;flex-direction:column;gap:32px}
+    .contact-block{display:flex;align-items:flex-start;gap:16px;padding:24px;border:1px solid var(--border);background:var(--card);transition:border-color .25s;text-decoration:none}
+    .contact-block:hover{border-color:rgba(212,175,55,.4)}
+    .contact-block-label{font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--fg)}
+    .contact-block-value{margin-top:4px;color:var(--fg-muted);font-size:13px}
+    .contact-block-value.gold{color:var(--gold);font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px}
+    .contact-block-note{margin-top:2px;color:var(--fg-dim);font-size:11px}
+    .form-header{display:flex;align-items:center;gap:12px;margin-bottom:32px}
+    .form-header svg{width:24px;height:24px;color:var(--gold)}
+    .form-header-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--fg)}
+    .form-btns{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+    @media(min-width:480px){.form-btns{flex-direction:row}}
+    .form-btns .btn{flex:1;justify-content:center;padding:20px 24px}
+    .form-security{display:flex;align-items:center;justify-content:center;gap:8px;font-size:11px;color:var(--fg-dim);margin-top:16px}
+    .form-security svg{width:12px;height:12px;color:var(--gold)}
+    .form-success{padding:48px;border:1px solid rgba(212,175,55,.3);background:var(--card);text-align:center;display:none}
+    .form-success.show{display:block}
+    .form-success-icon{width:64px;height:64px;color:var(--gold);margin:0 auto 24px}
+    .form-success-title{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.06em;color:var(--fg)}
+    .form-success-text{margin-top:16px;color:var(--fg-muted);max-width:380px;margin-left:auto;margin-right:auto;font-size:14px}
+    .testimonial-card{padding:32px;border:1px solid var(--border);background:var(--card);transition:border-color .25s}
+    .testimonial-card:hover{border-color:rgba(212,175,55,.3)}
+    .stars{display:flex;gap:4px;margin-bottom:16px}
+    .stars svg{width:14px;height:14px;fill:var(--gold);color:var(--gold)}
+    .testimonial-text{color:var(--fg-muted);font-size:14px;line-height:1.75;font-style:italic}
+    .testimonial-author{margin-top:24px;padding-top:16px;border-top:1px solid var(--border);display:flex;align-items:center;gap:12px}
+    .author-name{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;color:var(--fg)}
+    .author-role{font-size:11px;color:var(--fg-muted)}
+    .quote-icon svg{width:28px;height:28px;color:rgba(212,175,55,.25);margin-bottom:16px}
+    .cred-list{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:48px}
+    .cred-item{display:flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg-muted)}
+    .cred-item svg{width:14px;height:14px;color:var(--gold)}
+    .ep-checklist{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+    .ep-checklist li{display:flex;align-items:center;gap:12px;color:var(--fg-muted);font-size:13px}
+    .ep-checklist li svg{width:14px;height:14px;color:var(--gold);flex-shrink:0}
+    .areas-grid{display:grid;grid-template-columns:1fr;gap:32px}
+    @media(min-width:1024px){.areas-grid{grid-template-columns:1fr 2fr}}
+    .area-list{display:flex;flex-direction:column;gap:8px}
+    .area-btn{width:100%;text-align:left;padding:16px 24px;border:1px solid var(--border);background:var(--card);color:var(--fg-muted);font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.12em;display:flex;align-items:center;gap:12px;transition:all .25s;cursor:pointer}
+    .area-btn svg{width:18px;height:18px;flex-shrink:0}
+    .area-btn:hover{border-color:rgba(212,175,55,.3)}
+    .area-btn.active{border-color:var(--gold);background:var(--gold-dim);color:var(--fg)}
+    .area-btn.active svg{color:var(--gold)}
+    .area-detail{padding:32px;border:1px solid var(--border);background:var(--card);min-height:400px}
+    @media(min-width:640px){.area-detail{padding:48px}}
+    .area-detail-header{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+    .area-detail-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4vw,48px);letter-spacing:.06em;color:var(--fg)}
+    .area-divider{width:100%;height:1px;background:var(--border);margin-bottom:24px}
+    .area-services-title{margin-top:32px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--fg);margin-bottom:16px}
+    .area-services-list{display:grid;grid-template-columns:1fr;gap:8px}
+    @media(min-width:480px){.area-services-list{grid-template-columns:repeat(2,1fr)}}
+    .area-services-list li{display:flex;align-items:center;gap:8px;color:var(--fg-muted);font-size:13px}
+    .area-services-list li svg{width:14px;height:14px;color:var(--gold);flex-shrink:0}
+    .area-btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+    .position-card{padding:24px;border:1px solid var(--border);background:var(--card);transition:border-color .25s}
+    .position-card:hover{border-color:rgba(212,175,55,.3)}
+    .position-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg)}
+    .position-meta{margin-top:8px;display:flex;align-items:center;gap:12px;color:var(--fg-muted);font-size:12px}
+    .position-dot{width:4px;height:4px;border-radius:50%;background:var(--fg-muted)}
+    .benefits-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    @media(min-width:768px){.benefits-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(min-width:1024px){.benefits-grid{grid-template-columns:repeat(6,1fr)}}
+    .benefit-item{text-align:center}
+    .benefit-item svg{width:24px;height:24px;color:var(--gold);margin:0 auto 8px;display:block}
+    .benefit-text{font-family:'Montserrat',sans-serif;font-weight:600;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--fg-muted)}
+    @keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+
+<div id="toast"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" onclick="navigate('home');return false;"><img src="https://media.base44.com/images/public/user_69e8543a285c4cf5c4707817/5c96d6ac5_logojpg-01.jpg" alt="Outpost Security Services" /></a>
+    <div class="nav-links">
+      <a class="nav-link active" href="#" onclick="navigate('home');return false;">Home</a>
+      <a class="nav-link" href="#" onclick="navigate('about');return false;">About</a>
+      <a class="nav-link" href="#" onclick="navigate('services');return false;">Services</a>
+      <a class="nav-link" href="#" onclick="navigate('exec-protection');return false;">Executive Protection</a>
+      <a class="nav-link" href="#" onclick="navigate('service-areas');return false;">Service Areas</a>
+      <a class="nav-link" href="#" onclick="navigate('testimonials');return false;">Testimonials</a>
+      <a class="nav-link" href="#" onclick="navigate('careers');return false;">Careers</a>
+      <a class="nav-link" href="#" onclick="navigate('contact');return false;">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="tel:+13105551234" class="nav-phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>(310) 555-1234</a>
+      <a href="#" onclick="navigate('contact');return false;" class="btn btn-primary nav-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Get a Quote</a>
+      <div class="hamburger" id="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <a class="mobile-link active" href="#" onclick="navigate('home');return false;">Home</a>
+  <a class="mobile-link" href="#" onclick="navigate('about');return false;">About</a>
+  <a class="mobile-link" href="#" onclick="navigate('services');return false;">Services</a>
+  <a class="mobile-link" href="#" onclick="navigate('exec-protection');return false;">Executive Protection</a>
+  <a class="mobile-link" href="#" onclick="navigate('service-areas');return false;">Service Areas</a>
+  <a class="mobile-link" href="#" onclick="navigate('testimonials');return false;">Testimonials</a>
+  <a class="mobile-link" href="#" onclick="navigate('careers');return false;">Careers</a>
+  <a class="mobile-link" href="#" onclick="navigate('contact');return false;">Contact</a>
+  <div class="mobile-cta">
+    <a href="tel:+13105551234" class="mobile-phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>(310) 555-1234</a>
+    <a href="#" onclick="navigate('contact');return false;" class="btn btn-primary" style="justify-content:center;padding:20px 24px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Request Deployment</a>
+  </div>
+</div>
+
+<!-- ======== PAGE: HOME ======== -->
+<div id="page-home" class="page active">
+  <section id="home-hero">
+    <div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/4732fdcb7_generated_ddcd85b5.png" alt="Outpost Security Professional" /><div class="hero-gradient"></div><div class="hero-gradient-side"></div></div>
+    <div class="hero-gold-line"></div>
+    <div class="hero-content-wrap">
+      <div class="container">
+        <div style="max-width:640px;">
+          <span class="eyebrow">Vigilance · Integrity · Protection</span>
+          <h1 class="hero-title">ELITE SECURITY<br><span class="gold">SOLUTIONS</span></h1>
+          <p class="hero-sub">Professional security services across Southern California. Licensed, insured, and ready to deploy 24/7.</p>
+          <div class="hero-btns">
+            <a href="#" onclick="navigate('contact');return false;" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Request Deployment<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+            <a href="tel:+13105551234" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>Direct Command Line</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="about-image-wrap"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/76fab7fad_generated_4c90c57b.png" alt="Outpost Security Team" style="width:100%;aspect-ratio:4/3;object-fit:cover;" /><div class="about-image-border"></div><div class="about-corner"></div></div>
+        <div>
+          <span class="eyebrow">About Outpost</span>
+          <h2 class="section-title">YOUR SHIELD IN<br>SOUTHERN CALIFORNIA</h2>
+          <div class="gold-line"></div>
+          <p style="margin-top:24px;color:var(--fg-muted);line-height:1.8;">Outpost Security Services was founded on the principle that every property, every event, and every individual deserves the highest level of protection. Our team of elite security professionals brings decades of combined experience from military, law enforcement, and private security backgrounds.</p>
+          <p style="margin-top:16px;color:var(--fg-muted);line-height:1.8;">We don't just guard — we assess, strategize, and deploy comprehensive security solutions tailored to your unique threat landscape.</p>
+          <a href="#" onclick="navigate('about');return false;" class="text-link" style="margin-top:32px;">Learn Our Story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="stats-grid" style="margin-top:80px;">
+        <div class="stat-card"><div class="stat-value">24/7</div><div class="stat-label">Operations</div></div>
+        <div class="stat-card"><div class="stat-value">500+</div><div class="stat-label">Properties Secured</div></div>
+        <div class="stat-card"><div class="stat-value">100%</div><div class="stat-label">Licensed &amp; Insured</div></div>
+        <div class="stat-card"><div class="stat-value">15min</div><div class="stat-label">Avg Response</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-heading-center"><span class="eyebrow">Our Services</span><h2 class="section-title">COMPREHENSIVE PROTECTION</h2><div class="gold-line gold-line-center"></div><p class="section-desc">From armed security to executive protection, Outpost delivers tailored security solutions for every threat level.</p></div>
+      <div class="grid-3" style="margin-top:64px;">
+        <a href="#" onclick="navigate('services');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="card-title">Armed Security</div><p class="card-desc">Licensed armed officers for high-risk environments and critical assets.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+        <a href="#" onclick="navigate('services');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg><div class="card-title">Unarmed Security</div><p class="card-desc">Professional officers for commercial, residential, and retail properties.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+        <a href="#" onclick="navigate('services');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><div class="card-title">Vehicle Patrol</div><p class="card-desc">Marked patrol units providing visible deterrence across your properties.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+        <a href="#" onclick="navigate('exec-protection');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><div class="card-title">Executive Protection</div><p class="card-desc">Discreet close protection for VIPs, executives, and high-profile individuals.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+        <a href="#" onclick="navigate('services');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><div class="card-title">Commercial Security</div><p class="card-desc">Comprehensive security programs for offices, warehouses, and retail.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+        <a href="#" onclick="navigate('services');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><div class="card-title">Fire Watch</div><p class="card-desc">Certified fire watch services ensuring compliance and safety.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+      </div>
+      <div style="text-align:center;margin-top:48px;"><a href="#" onclick="navigate('services');return false;" class="text-link">View All Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-heading-center"><span class="eyebrow">Why Outpost</span><h2 class="section-title">THE OUTPOST ADVANTAGE</h2><div class="gold-line gold-line-center"></div><p class="section-desc">What sets us apart from every other security company in Southern California.</p></div>
+      <div class="grid-3" style="margin-top:64px;">
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div><div><div class="why-title">Licensed &amp; Insured</div><p class="why-desc">Fully licensed through California BSIS with comprehensive insurance coverage.</p></div></div>
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="why-title">Rapid Response</div><p class="why-desc">Industry-leading response times with 24/7 dispatch capability.</p></div></div>
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m17 11 2 2 4-4"/></svg></div><div><div class="why-title">Elite Personnel</div><p class="why-desc">Highly trained officers with military, law enforcement, and security backgrounds.</p></div></div>
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div><div><div class="why-title">24/7 Operations</div><p class="why-desc">Around-the-clock operations center monitoring and support.</p></div></div>
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><div class="why-title">Dedicated Account Manager</div><p class="why-desc">A single point of contact who understands your property and needs.</p></div></div>
+        <div class="why-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">Tailored Solutions</div><p class="why-desc">Custom security plans designed specifically for your environment and risk profile.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;z-index:0;"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/3efeef996_generated_ccb1cfde.png" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.1;" /><div style="position:absolute;inset:0;background:rgba(10,10,11,.8);"></div></div>
+    <div class="container" style="position:relative;z-index:1;text-align:center;">
+      <span class="eyebrow">Areas of Operation</span>
+      <h2 class="section-title">SOUTHERN CALIFORNIA COVERAGE</h2>
+      <div class="gold-line gold-line-center"></div>
+      <div class="area-tags">
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Los Angeles</a>
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Torrance</a>
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Long Beach</a>
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Orange County</a>
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Riverside</a>
+        <a href="#" onclick="navigate('service-areas');return false;" class="area-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>San Diego</a>
+      </div>
+      <div style="margin-top:48px;"><a href="#" onclick="navigate('service-areas');return false;" class="text-link" style="justify-content:center;">View Full Coverage Map <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a></div>
+    </div>
+  </section>
+  <div id="home-cta"></div>
+</div>
+
+<!-- ======== PAGE: ABOUT ======== -->
+<div id="page-about" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/2d04a3b4b_generated_abc4c2ef.png" alt="Night patrol" /><div class="hero-bg-overlay"></div></div><div class="hero-content container"><span class="eyebrow">About Outpost</span><h1 class="page-title">THE OUTPOST STORY</h1><div class="gold-line"></div></div></section>
+  <section class="section"><div class="container"><div class="grid-2" style="align-items:center;"><div><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/76fab7fad_generated_4c90c57b.png" alt="Outpost Security Team" style="width:100%;aspect-ratio:4/3;object-fit:cover;" /></div><div><h2 class="section-title">BUILT ON DISCIPLINE</h2><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);line-height:1.8;">Outpost Security Services was established to fill a critical gap in Southern California's private security landscape. Too many providers offer generic, one-size-fits-all approaches to security. We do things differently.</p><p style="margin-top:16px;color:var(--fg-muted);line-height:1.8;">Our leadership team brings decades of combined experience from military special operations, federal law enforcement, and Fortune 500 corporate security divisions. This expertise informs everything we do — from officer recruitment and training to operational planning and real-time threat assessment.</p><p style="margin-top:16px;color:var(--fg-muted);line-height:1.8;">Every security deployment begins with a comprehensive site assessment, followed by a custom-tailored security plan designed for your specific environment, threat level, and operational requirements. We don't guard properties — we protect assets, people, and peace of mind.</p></div></div></div></section>
+  <section class="section-sm section-dark"><div class="container"><div class="stats-grid"><div class="stat-card"><div class="stat-value">24/7</div><div class="stat-label">Operations Center</div></div><div class="stat-card"><div class="stat-value">500+</div><div class="stat-label">Properties Secured</div></div><div class="stat-card"><div class="stat-value">98%</div><div class="stat-label">Client Retention</div></div><div class="stat-card"><div class="stat-value">15min</div><div class="stat-label">Avg Response Time</div></div></div></div></section>
+  <section class="section"><div class="container"><div class="section-heading-center"><span class="eyebrow">Our Values</span><h2 class="section-title">WHAT WE STAND FOR</h2><div class="gold-line gold-line-center"></div><p class="section-desc">These core principles guide every decision, every deployment, and every interaction.</p></div><div class="grid-2" style="margin-top:64px;"><div class="card" style="display:flex;gap:20px;"><div class="icon-box" style="width:56px;height:56px;flex-shrink:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="card-title">Vigilance</div><p class="card-desc">We maintain unwavering alertness, anticipating threats before they materialize.</p></div></div><div class="card" style="display:flex;gap:20px;"><div class="icon-box" style="width:56px;height:56px;flex-shrink:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><div><div class="card-title">Integrity</div><p class="card-desc">Our operations are built on honesty, transparency, and ethical conduct at every level.</p></div></div><div class="card" style="display:flex;gap:20px;"><div class="icon-box" style="width:56px;height:56px;flex-shrink:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg></div><div><div class="card-title">Excellence</div><p class="card-desc">We set the highest standards in training, equipment, and service delivery.</p></div></div><div class="card" style="display:flex;gap:20px;"><div class="icon-box" style="width:56px;height:56px;flex-shrink:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div><div class="card-title">Preparedness</div><p class="card-desc">Every officer is trained to respond decisively in any scenario.</p></div></div></div></div></section>
+  <section class="section section-dark"><div class="container"><div class="section-heading-center"><span class="eyebrow">Credentials</span><h2 class="section-title">FULLY LICENSED &amp; CERTIFIED</h2><div class="gold-line gold-line-center"></div></div><div class="cred-list"><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>California BSIS Licensed</div><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Fully Bonded &amp; Insured</div><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Armed Guard Permits</div><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>OSHA Compliant</div><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>First Aid &amp; CPR Certified</div><div class="cred-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Background Verified</div></div><div style="text-align:center;margin-top:48px;"><img src="https://media.base44.com/images/public/user_69e8543a285c4cf5c4707817/c221ad7c2_OutpostBadge.png" alt="Outpost Security Badge" style="height:160px;width:auto;opacity:.8;margin:0 auto;" /></div></div></section>
+  <div id="about-cta"></div>
+</div>
+
+<!-- ======== PAGE: SERVICES ======== -->
+<div id="page-services" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/6e888bf1e_generated_7e7068b4.png" alt="Patrol vehicle" /><div class="hero-bg-overlay"></div></div><div class="hero-content container"><span class="eyebrow">What We Do</span><h1 class="page-title">OUR SERVICES</h1><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;max-width:640px;line-height:1.7;">Outpost Security Services offers a comprehensive suite of private security solutions designed for every threat level and environment across Southern California.</p></div></section>
+  <section class="section"><div class="container"><div class="grid-3">
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="card-title">Armed Security</div><p class="card-desc">Licensed armed officers for banks, high-risk facilities, and critical infrastructure. Our armed personnel undergo rigorous firearms training and de-escalation protocols.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></svg><div class="card-title">Unarmed Security</div><p class="card-desc">Professional uniformed officers providing access control, visitor management, and visible deterrence for commercial and residential properties.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><div class="card-title">Vehicle Patrol</div><p class="card-desc">Marked patrol vehicles conducting randomized checks across your properties. GPS-tracked for full accountability and rapid incident response.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><div class="card-title">Fire Watch</div><p class="card-desc">Certified fire watch officers ensuring compliance when fire suppression systems are offline. Detailed logs and immediate fire department coordination.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('exec-protection');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><div class="card-title">Executive Protection</div><p class="card-desc">Discreet close protection for VIPs, corporate executives, and high-profile individuals. Advance teams, secure transportation, and threat assessment included.</p><div class="card-hover-arrow">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div class="card-title">Event Security</div><p class="card-desc">Comprehensive event security planning and execution for corporate functions, concerts, private events, and public gatherings of any scale.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M6 20V8m4 12V4m4 16V8m4 12V4"/></svg><div class="card-title">Construction Site Security</div><p class="card-desc">Prevent theft, vandalism, and unauthorized access at active construction sites. 24-hour coverage with equipment and material protection protocols.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><div class="card-title">Residential Security</div><p class="card-desc">Gate officers, roving patrols, and community security programs for HOAs, gated communities, and luxury residential developments.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><div class="card-title">Commercial Security</div><p class="card-desc">Tailored security programs for office complexes, warehouses, retail centers, hotels, and corporate campuses.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg><div class="card-title">Loss Prevention</div><p class="card-desc">Plainclothes and uniformed loss prevention officers reducing shrinkage and protecting revenue for retail and distribution environments.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><div class="card-title">Security Consulting</div><p class="card-desc">Comprehensive risk assessments, vulnerability analysis, and security program development by our team of experienced consultants.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+    <a href="#" onclick="navigate('contact');return false;" class="card" style="display:block;color:inherit;"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><div class="card-title">Emergency Response</div><p class="card-desc">Rapid deployment teams for emergency situations, natural disasters, and critical incidents requiring immediate professional security presence.</p><div class="card-hover-arrow">Request Service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></div></a>
+  </div></div></section>
+  <div id="services-cta"></div>
+</div>
+
+  <!-- ============================================================
+  OUTPOST SECURITY SERVICES – PART 2
+  Instructions: Copy everything between the <body> tags of this file
+  and paste it JUST BEFORE the </body> tag in outpost-part1.html.
+  That produces one complete, standalone HTML file.
+============================================================ -->
+
+<!-- ======== PAGE: EXECUTIVE PROTECTION ======== -->
+<div id="page-exec-protection" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/62beb1e5d_generated_d217219f.png" alt="Executive protection specialist" style="opacity:.2;" /><div class="hero-bg-overlay"></div></div>
+    <div class="hero-content container"><div style="max-width:760px;"><span class="eyebrow">Premium Service</span><h1 class="page-title">EXECUTIVE<br>PROTECTION</h1><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;line-height:1.7;">When the stakes are personal, Outpost delivers the highest caliber of close protection. Our executive protection division operates with the precision of a military unit and the discretion of a private service.</p><div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;"><a href="#" onclick="navigate('contact');return false;" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Request Protection Detail</a><a href="tel:+13105551234" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>Secure Line</a></div></div></div>
+  </section>
+  <section class="section"><div class="container"><div class="grid-2" style="align-items:center;"><div style="position:relative;overflow:visible;"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/62beb1e5d_generated_d217219f.png" alt="Executive protection" style="width:100%;aspect-ratio:3/2;object-fit:cover;" /><div style="position:absolute;bottom:-16px;right:-16px;width:96px;height:96px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);pointer-events:none;"></div></div><div><h2 class="section-title">PROTECTION AT<br>THE HIGHEST LEVEL</h2><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);line-height:1.8;">Our executive protection agents are drawn from elite military units, federal law enforcement, and top-tier private security firms. Each agent undergoes extensive vetting, advanced tactical training, and ongoing professional development.</p><ul class="ep-checklist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Former military &amp; law enforcement operators</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Advanced firearms &amp; defensive tactics certified</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Emergency medical response trained</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Surveillance detection specialists</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Confidential &amp; NDA-bound</li></ul></div></div></div></section>
+  <section class="section section-dark"><div class="container"><div class="section-heading-center"><span class="eyebrow">Capabilities</span><h2 class="section-title">FULL SPECTRUM PROTECTION</h2><div class="gold-line gold-line-center"></div></div><div class="grid-3" style="margin-top:64px;">
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><div class="card-title">Close Protection</div><p class="card-desc">Highly trained specialists providing discreet personal security for executives, dignitaries, and VIPs.</p></div>
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><div class="card-title">Secure Transportation</div><p class="card-desc">Armored and standard vehicle convoys with trained protective drivers and advance route planning.</p></div>
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div class="card-title">Advance Teams</div><p class="card-desc">Pre-deployment reconnaissance of venues, routes, and locations to identify and mitigate potential threats.</p></div>
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg><div class="card-title">Threat Assessment</div><p class="card-desc">Comprehensive risk analysis and intelligence gathering to proactively address security concerns.</p></div>
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><div class="card-title">Event Security Detail</div><p class="card-desc">Multi-agent protection details for corporate events, galas, and high-profile public appearances.</p></div>
+    <div class="card"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="card-title">Residential Protection</div><p class="card-desc">Estate security, perimeter monitoring, and access control for high-net-worth residences.</p></div>
+  </div></div></section>
+  <div id="ep-cta"></div>
+</div>
+
+<!-- ======== PAGE: SERVICE AREAS ======== -->
+<div id="page-service-areas" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/3efeef996_generated_ccb1cfde.png" alt="Southern California" /><div class="hero-bg-overlay"></div></div><div class="hero-content container"><span class="eyebrow">Areas of Operation</span><h1 class="page-title">SERVICE AREAS</h1><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;max-width:640px;line-height:1.7;">Outpost Security Services maintains operational capability across all of Southern California, from Los Angeles to San Diego.</p></div></section>
+  <section class="section"><div class="container"><div class="areas-grid"><div class="area-list" id="area-list">
+    <button class="area-btn active" onclick="selectArea(this,0)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Los Angeles</button>
+    <button class="area-btn" onclick="selectArea(this,1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Torrance</button>
+    <button class="area-btn" onclick="selectArea(this,2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Long Beach</button>
+    <button class="area-btn" onclick="selectArea(this,3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Orange County</button>
+    <button class="area-btn" onclick="selectArea(this,4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Riverside</button>
+    <button class="area-btn" onclick="selectArea(this,5)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>San Diego</button>
+  </div><div class="area-detail" id="area-detail"></div></div></div></section>
+  <div id="areas-cta"></div>
+</div>
+
+<!-- ======== PAGE: TESTIMONIALS ======== -->
+<div id="page-testimonials" class="page">
+  <section class="page-hero" style="background:linear-gradient(to bottom,var(--card),var(--bg));"><div class="hero-content container" style="text-align:center;"><span class="eyebrow">Proven Results</span><h1 class="page-title">CLIENT TESTIMONIALS</h1><div class="gold-line gold-line-center"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.7;">Don't take our word for it. Here's what property managers, executives, and business owners across Southern California say about Outpost.</p></div></section>
+  <section class="section"><div class="container"><div class="grid-3">
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"Outpost transformed our building's security posture overnight. Their officers are professional, punctual, and proactive. Incidents dropped 85% in the first quarter."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><div><div class="author-name">Michael R.</div><div class="author-role">Property Manager, Downtown LA</div></div></div></div>
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"After trying three other security companies, Outpost was a revelation. Their team actually takes ownership of our community's safety. Our residents finally feel secure."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div><div class="author-name">Sarah K.</div><div class="author-role">HOA President, Orange County</div></div></div></div>
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"We've used Outpost for multiple high-profile events and they never disappoint. Their advance planning is thorough, officers are presentable, and communication is flawless."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><div><div class="author-name">David L.</div><div class="author-role">Event Coordinator</div></div></div></div>
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"Equipment theft was costing us tens of thousands before Outpost. Since they took over site security, we haven't lost a single piece of equipment."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M6 20V8m4 12V4m4 16V8m4 12V4"/></svg></div><div><div class="author-name">Jennifer M.</div><div class="author-role">Construction Project Manager</div></div></div></div>
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"Outpost's loss prevention team reduced our shrinkage by 60% across four locations. They're discreet, professional, and incredibly effective."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg></div><div><div class="author-name">Robert T.</div><div class="author-role">Retail Operations Director</div></div></div></div>
+    <div class="testimonial-card"><div class="quote-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div><div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p class="testimonial-text">"Our guests expect the highest level of service and discretion. Outpost delivers both. Five-star service for a five-star property."</p><div class="testimonial-author"><div class="icon-box-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><div><div class="author-name">Amanda P.</div><div class="author-role">Luxury Resort Manager, San Diego</div></div></div></div>
+  </div></div></section>
+  <section class="section-sm section-dark section-bordered"><div class="container"><div class="stats-grid"><div class="stat-card"><div class="stat-value">98%</div><div class="stat-label">Client Retention</div></div><div class="stat-card"><div class="stat-value">500+</div><div class="stat-label">Properties Protected</div></div><div class="stat-card"><div class="stat-value">4.9/5</div><div class="stat-label">Average Rating</div></div><div class="stat-card"><div class="stat-value">85%</div><div class="stat-label">Incident Reduction</div></div></div></div></section>
+  <div id="testimonials-cta"></div>
+</div>
+
+<!-- ======== PAGE: CAREERS ======== -->
+<div id="page-careers" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/2d04a3b4b_generated_abc4c2ef.png" alt="Security team" /><div class="hero-bg-overlay"></div></div><div class="hero-content container"><span class="eyebrow">Join the Team</span><h1 class="page-title">CAREERS</h1><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;max-width:640px;line-height:1.7;">Outpost Security Services is always looking for disciplined, professional individuals to join our elite team. If you have a passion for protection, we want to hear from you.</p></div></section>
+  <section class="section"><div class="container"><div class="section-heading-center"><span class="eyebrow">Open Positions</span><h2 class="section-title">CURRENT OPPORTUNITIES</h2><div class="gold-line gold-line-center"></div></div><div class="grid-3" style="margin-top:64px;"><div class="position-card"><div class="position-title">Armed Security Officer</div><div class="position-meta"><span>Full-Time</span><div class="position-dot"></div><span>All SoCal Regions</span></div></div><div class="position-card"><div class="position-title">Unarmed Security Officer</div><div class="position-meta"><span>Full / Part-Time</span><div class="position-dot"></div><span>All SoCal Regions</span></div></div><div class="position-card"><div class="position-title">Patrol Driver</div><div class="position-meta"><span>Full-Time</span><div class="position-dot"></div><span>Los Angeles / OC</span></div></div><div class="position-card"><div class="position-title">Executive Protection Agent</div><div class="position-meta"><span>Full-Time</span><div class="position-dot"></div><span>Los Angeles</span></div></div><div class="position-card"><div class="position-title">Field Supervisor</div><div class="position-meta"><span>Full-Time</span><div class="position-dot"></div><span>All SoCal Regions</span></div></div><div class="position-card"><div class="position-title">Dispatch / Operations</div><div class="position-meta"><span>Full-Time</span><div class="position-dot"></div><span>HQ Office</span></div></div></div></div></section>
+  <section class="section-sm section-dark section-bordered"><div class="container"><div class="benefits-grid"><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg><div class="benefit-text">Competitive Pay &amp; Overtime</div></div><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><div class="benefit-text">Health &amp; Dental Benefits</div></div><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div class="benefit-text">Flexible Scheduling</div></div><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="benefit-text">Paid Training &amp; Certifications</div></div><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><div class="benefit-text">Career Advancement</div></div><div class="benefit-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><div class="benefit-text">Professional Equipment Provided</div></div></div></div></section>
+  <section class="section"><div class="container" style="max-width:760px;"><div class="section-heading-center"><span class="eyebrow">Apply Now</span><h2 class="section-title">JOIN OUTPOST</h2><div class="gold-line gold-line-center"></div></div>
+    <form id="careers-form" onsubmit="submitCareers(event)" class="contact-form" style="margin-top:48px;">
+      <div class="form-grid"><div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-input" required placeholder="Jane Doe" /></div><div class="form-group"><label class="form-label">Email *</label><input type="email" class="form-input" required placeholder="jane@email.com" /></div><div class="form-group"><label class="form-label">Phone *</label><input type="tel" class="form-input" required placeholder="(310) 555-0000" /></div><div class="form-group"><label class="form-label">Position Interest</label><select class="form-select"><option value="">Select position</option><option>Armed Security Officer</option><option>Unarmed Security Officer</option><option>Patrol Driver</option><option>Executive Protection Agent</option><option>Field Supervisor</option><option>Dispatch / Operations</option><option>Other</option></select></div><div class="form-group"><label class="form-label">Years of Experience</label><input type="text" class="form-input" placeholder="e.g. 3 years" /></div><div class="form-group"><label class="form-label">Valid Guard Card?</label><select class="form-select"><option value="">Select</option><option>Yes</option><option>No</option><option>In Progress</option></select></div></div>
+      <div class="form-group" style="margin-bottom:20px;"><label class="form-label">Additional Information</label><textarea class="form-textarea" placeholder="Tell us about your experience..."></textarea></div>
+      <button type="submit" class="btn btn-primary" id="careers-submit" style="width:100%;justify-content:center;padding:20px;font-size:13px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Submit Application</button>
+    </form>
+  </div></section>
+</div>
+
+<!-- ======== PAGE: CONTACT ======== -->
+<div id="page-contact" class="page">
+  <section class="page-hero"><div class="hero-bg"><img src="https://media.base44.com/images/public/6a15e32362b01f667a7592f1/c35a31e7e_generated_e4087eaf.png" alt="Operations center" /><div class="hero-bg-overlay"></div></div><div class="hero-content container"><span class="eyebrow">Contact Us</span><h1 class="page-title">REQUEST<br>DEPLOYMENT</h1><div class="gold-line"></div><p style="margin-top:24px;color:var(--fg-muted);font-size:18px;max-width:640px;line-height:1.7;">Ready to secure your property? Fill out the form below or call our direct line for an immediate response.</p></div></section>
+  <section class="section"><div class="container"><div class="contact-grid">
+    <div class="contact-info">
+      <div><h2 class="contact-heading">DIRECT CONTACT</h2><div class="gold-line"></div></div>
+      <a href="tel:+13105551234" class="contact-block"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg></div><div><div class="contact-block-label">Secure Line</div><div class="contact-block-value gold">(310) 555-1234</div><div class="contact-block-note">Available 24/7</div></div></a>
+      <a href="mailto:info@outpostsecurity.com" class="contact-block"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="contact-block-label">Email</div><div class="contact-block-value">info@outpostsecurity.com</div></div></a>
+      <div class="contact-block" style="cursor:default;"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="contact-block-label">Service Area</div><div class="contact-block-value">All of Southern California</div><div class="contact-block-note">LA · Torrance · Long Beach · OC · Riverside · San Diego</div></div></div>
+      <div class="contact-block" style="cursor:default;"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="contact-block-label">Operations</div><div class="contact-block-value">24 Hours / 7 Days a Week</div><div class="contact-block-note">Dispatch always available</div></div></div>
+    </div>
+    <div>
+      <div id="contact-success" class="form-success"><svg class="form-success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div class="form-success-title">REQUEST RECEIVED</div><p class="form-success-text">Thank you for your inquiry. A member of our team will contact you within 1 hour to discuss your security needs.</p><button onclick="resetContactForm()" class="btn btn-primary" style="margin-top:32px;">Submit Another Request</button></div>
+      <form id="contact-form" onsubmit="submitContact(event)" class="contact-form">
+        <div class="form-header"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="form-header-title">Security Assessment Request</div></div>
+        <div class="form-grid"><div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-input" required placeholder="John Smith" /></div><div class="form-group"><label class="form-label">Email *</label><input type="email" class="form-input" required placeholder="john@company.com" /></div><div class="form-group"><label class="form-label">Phone *</label><input type="tel" class="form-input" required placeholder="(310) 555-0000" /></div><div class="form-group"><label class="form-label">Company / Property</label><input type="text" class="form-input" placeholder="Company name" /></div><div class="form-group"><label class="form-label">Service Needed</label><select class="form-select"><option value="">Select service</option><option>Armed Security</option><option>Unarmed Security</option><option>Vehicle Patrol</option><option>Fire Watch</option><option>Executive Protection</option><option>Event Security</option><option>Construction Site Security</option><option>Residential Security</option><option>Commercial Security</option><option>Loss Prevention</option><option>Security Consulting</option><option>Emergency Response</option><option>Other</option></select></div><div class="form-group"><label class="form-label">City / Area</label><input type="text" class="form-input" placeholder="e.g. Los Angeles" /></div></div>
+        <div class="form-group" style="margin-bottom:0;"><label class="form-label">Message / Details</label><textarea class="form-textarea" placeholder="Tell us about your security needs..."></textarea></div>
+        <div class="form-btns"><button type="submit" class="btn btn-primary" id="contact-submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Submit Request</button><a href="tel:+13105551234" class="btn btn-outline-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>Call Direct</a></div>
+        <div class="form-security"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Verified &amp; Secure — Your information is confidential</div>
+      </form>
+    </div>
+  </div></div></section>
+</div>
+
+<!-- ======== FOOTER ======== -->
+<footer>
+  <div class="footer-cta"><div class="container footer-cta-inner"><div><div class="footer-cta-title">READY TO SECURE YOUR PROPERTY?</div><div class="footer-cta-sub">Request a free security assessment today.</div></div><div class="footer-cta-btns"><a href="#" onclick="navigate('contact');return false;" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Get a Quote<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a><a href="tel:+13105551234" class="btn btn-outline-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>(310) 555-1234</a></div></div></div>
+  <div class="footer-main"><div class="container"><div class="footer-grid">
+    <div class="footer-logo"><img src="https://media.base44.com/images/public/user_69e8543a285c4cf5c4707817/5c96d6ac5_logojpg-01.jpg" alt="Outpost Security Services" /><p class="footer-desc">Outpost Security Services provides elite private security solutions across Southern California. Licensed, insured, and committed to your safety.</p><div class="footer-ops"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>24/7 Operations Center</div></div>
+    <div class="footer-col"><div class="footer-col-title">Services</div><ul><li><a href="#" onclick="navigate('services');return false;">Armed Security</a></li><li><a href="#" onclick="navigate('services');return false;">Unarmed Security</a></li><li><a href="#" onclick="navigate('services');return false;">Vehicle Patrol</a></li><li><a href="#" onclick="navigate('exec-protection');return false;">Executive Protection</a></li><li><a href="#" onclick="navigate('services');return false;">Event Security</a></li><li><a href="#" onclick="navigate('services');return false;">Fire Watch</a></li></ul></div>
+    <div class="footer-col"><div class="footer-col-title">Quick Links</div><ul><li><a href="#" onclick="navigate('about');return false;">About Us</a></li><li><a href="#" onclick="navigate('service-areas');return false;">Service Areas</a></li><li><a href="#" onclick="navigate('testimonials');return false;">Testimonials</a></li><li><a href="#" onclick="navigate('careers');return false;">Careers</a></li><li><a href="#" onclick="navigate('contact');return false;">Contact</a></li></ul></div>
+    <div class="footer-col"><div class="footer-col-title">Contact</div><div style="display:flex;flex-direction:column;gap:12px;"><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg><a href="tel:+13105551234">(310) 555-1234</a></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:info@outpostsecurity.com">info@outpostsecurity.com</a></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Serving All of Southern California</span></div></div></div>
+  </div></div></div>
+  <div class="container"><div class="footer-bottom"><span>&copy; <span id="year"></span> Outpost Security Services. All rights reserved.</span><span>Licensed &amp; Insured · PPO# 00000 · California BSIS</span></div></div>
+</footer>
+
+<!-- ======== JAVASCRIPT ======== -->
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+window.addEventListener('scroll', () => { document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40); });
+function toggleMobile() {
+  const m = document.getElementById('mobile-menu'), h = document.getElementById('hamburger');
+  const open = m.classList.toggle('open');
+  h.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+const PAGES = ['home','about','services','exec-protection','service-areas','testimonials','careers','contact'];
+function navigate(page) {
+  PAGES.forEach(p => { const el = document.getElementById('page-' + p); if (el) el.classList.remove('active'); });
+  const t = document.getElementById('page-' + page);
+  if (t) t.classList.add('active');
+  document.querySelectorAll('.nav-link, .mobile-link').forEach(l => {
+    l.classList.remove('active');
+    if ((l.getAttribute('onclick') || '').includes("'" + page + "'")) l.classList.add('active');
+  });
+  const m = document.getElementById('mobile-menu'), h = document.getElementById('hamburger');
+  m.classList.remove('open'); h.classList.remove('open'); document.body.style.overflow = '';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (page === 'service-areas') initServiceAreas();
+}
+function ctaHTML(title, subtitle) {
+  return `<div class="cta-banner"><div class="cta-banner-gradient"></div><div class="cta-banner-line-top"></div><div class="cta-banner-line-bot"></div><div class="cta-banner-inner container"><h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,64px);letter-spacing:.06em;color:#fff;">${title}</h2><p style="margin-top:16px;color:var(--fg-muted);font-size:17px;max-width:600px;margin-left:auto;margin-right:auto;">${subtitle}</p><div class="cta-banner-btns"><a href="#" onclick="navigate('contact');return false;" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Request Deployment<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="m9 18 6-6-6-6"/></svg></a><a href="tel:+13105551234" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>(310) 555-1234</a></div></div></div>`;
+}
+['home-cta','about-cta'].forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = ctaHTML('SECURE YOUR PROPERTY TODAY','Get a free security assessment from our team of professionals.'); });
+const se = document.getElementById('services-cta'); if (se) se.innerHTML = ctaHTML('NEED A CUSTOM SECURITY PLAN?','Our consultants will design a comprehensive solution tailored to your specific needs.');
+const ep = document.getElementById('ep-cta'); if (ep) ep.innerHTML = ctaHTML('REQUIRE EXECUTIVE PROTECTION?','Speak with our protection detail coordinator for a confidential consultation.');
+const ac = document.getElementById('areas-cta'); if (ac) ac.innerHTML = ctaHTML('NEED COVERAGE IN YOUR AREA?',"If your location isn't listed, contact us — we deploy across all of Southern California.");
+const tc = document.getElementById('testimonials-cta'); if (tc) tc.innerHTML = ctaHTML('JOIN 500+ SATISFIED CLIENTS','Experience the Outpost difference. Request your free security assessment today.');
+const AREAS = [
+  { name:'Los Angeles',  desc:"From Downtown LA to the Westside, our teams provide comprehensive security coverage across the nation's second-largest city.", services:['Armed & Unarmed Guards','Executive Protection','Event Security','Commercial Patrol'] },
+  { name:'Torrance',     desc:'Protecting businesses, residential communities, and industrial properties throughout the South Bay region.',                   services:['Vehicle Patrol','Commercial Security','Residential Protection','Fire Watch'] },
+  { name:'Long Beach',   desc:'Port-adjacent security expertise for commercial, industrial, and residential clients in Long Beach and surrounding areas.',    services:['Industrial Security','Port Adjacent Patrol','Residential Guards','Construction Sites'] },
+  { name:'Orange County',desc:"Premium security services for Orange County's commercial districts, luxury residential communities, and corporate campuses.",   services:['Corporate Security','HOA Patrols','Executive Protection','Event Security'] },
+  { name:'Riverside',    desc:'Expanding coverage across the Inland Empire with reliable security solutions for growing communities and businesses.',         services:['Construction Security','Commercial Patrol','Warehouse Protection','Fire Watch'] },
+  { name:'San Diego',    desc:'Full-service security operations serving San Diego County from the coast to the inland valleys.',                             services:['Armed Security','Hotel & Resort Security','Event Protection','Vehicle Patrol'] },
+];
+function selectArea(btn, idx) {
+  document.querySelectorAll('.area-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderArea(idx);
+}
+function renderArea(idx) {
+  const a = AREAS[idx];
+  const svgPin = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`;
+  const svgChk = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>`;
+  const svgSh  = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`;
+  const svgPh  = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>`;
+  const svgArr = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>`;
+  document.getElementById('area-detail').innerHTML = `
+    <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px;"><div class="icon-box">${svgPin}</div><div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4vw,48px);letter-spacing:.06em;color:var(--fg);">${a.name.toUpperCase()}</div></div>
+    <div style="width:100%;height:1px;background:var(--border);margin-bottom:24px;"></div>
+    <p style="color:var(--fg-muted);line-height:1.75;">${a.desc}</p>
+    <div style="margin-top:32px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--fg);margin-bottom:16px;">Available Services</div>
+    <ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;">${a.services.map(s => `<li style="display:flex;align-items:center;gap:8px;color:var(--fg-muted);font-size:13px;">${svgChk}${s}</li>`).join('')}</ul>
+    <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;">
+      <a href="#" onclick="navigate('contact');return false;" class="btn btn-primary">${svgSh}Secure ${a.name}${svgArr}</a>
+      <a href="tel:+13105551234" class="btn btn-outline">${svgPh}Call Now</a>
+    </div>`;
+}
+function initServiceAreas() { renderArea(0); }
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 4500);
+}
+function submitContact(e) {
+  e.preventDefault();
+  const btn = document.getElementById('contact-submit');
+  btn.disabled = true;
+  btn.innerHTML = 'Submitting...';
+  setTimeout(() => {
+    document.getElementById('contact-form').style.display = 'none';
+    document.getElementById('contact-success').classList.add('show');
+    showToast('Your request has been received. We will contact you within 1 hour.');
+    btn.disabled = false;
+  }, 1200);
+}
+function resetContactForm() {
+  document.getElementById('contact-form').reset();
+  document.getElementById('contact-form').style.display = '';
+  document.getElementById('contact-success').classList.remove('show');
+  document.getElementById('contact-submit').innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Submit Request';
+}
+function submitCareers(e) {
+  e.preventDefault();
+  const btn = document.getElementById('careers-submit');
+  btn.disabled = true; btn.innerHTML = 'Submitting...';
+  setTimeout(() => {
+    document.getElementById('careers-form').reset();
+    showToast('Application submitted! We will contact you shortly.');
+    btn.disabled = false;
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Submit Application';
+  }, 1200);
+}
+initServiceAreas();
+</script>
+
+
+
+</body>
+</html>
